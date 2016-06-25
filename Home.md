@@ -1,4 +1,4 @@
-## Welcome to Wolframpi!
+## Welcome to AlphaPi!
 
 ### This is an open-source project aiming to aggregate useful information from various sources, and intelligently show the most relevant information to the user in a sleek calculator-like hardware package that can be useful to students and engineers.
 
